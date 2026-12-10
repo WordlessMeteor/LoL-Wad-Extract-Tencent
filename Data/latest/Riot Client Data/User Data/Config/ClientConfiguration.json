@@ -128,6 +128,11 @@
                 "lol.client_settings.player_behavior.display_login_text_chat_restrictions": false,
                 "lol.client_settings.player_platform_edge.enabled": true,
                 "lol.client_settings.player_platform_edge.url": "https://hn1-k8s-sgp.lol.qq.com:21019",
+                "lol.client_settings.ranked.challenger_ladder_enabled_queues": [
+                    "RANKED_SOLO_5x5",
+                    "RANKED_FLEX_SR",
+                    "RANKED_PREMADE_5x5"
+                ],
                 "lol.client_settings.ranked.top_rated_ladders_enabled": [],
                 "lol.client_settings.replays.gamhs.enabled": true,
                 "lol.client_settings.reward_track.scrolling_arrows_enabled": true,
@@ -699,7 +704,7 @@
                 "lol.game_client_settings.tft_rotational_shop": {
                     "enabled": true,
                     "forceUpgradeEnabled": false,
-                    "tencentRpPurchaseUrl": "https://lol.qq.com/pay/pay.html",
+                    "tencentRpPurchaseUrl": "https://lol.qq.com/pay/msdk/pay.html",
                     "useEvergreenStore": true
                 },
                 "lol.game_client_settings.tft_team_planner_save_load_enabled": true,
@@ -2634,7 +2639,3072 @@
                 "type": 0,
                 "version": ""
             },
-            "updateTime": 1796729614
+            "updateTime": 1796869580
+        },
+        {
+            "data": {
+                "keystone.client.feature_flags.gaWarningMailboxIntegration.enabled": true,
+                "keystone.client.feature_flags.penaltyNotifications.enabled": true,
+                "keystone.client.feature_flags.playerReportingMailboxIntegration.enabled": true,
+                "keystone.client.feature_flags.playerReportingPasIntegration.enabled": false,
+                "keystone.client.feature_flags.playerReportingReporterFeedback.enabled": false,
+                "keystone.client.feature_flags.voice_chat.use_vts2": true,
+                "keystone.client.feature_flags.voice_chat.use_vts3": true,
+                "keystone.client_config.cache_duration_sec": 1800,
+                "keystone.client_config.diagnostics_enabled": false,
+                "keystone.client_config.total_configs_to_save": 25,
+                "keystone.entitlements.enabled": true,
+                "keystone.entitlements.url": "https://hn1-k8s-entitlements.lol.qq.com:28088/api/token/v1",
+                "keystone.gamesession.allow_game_session_taken_over": true,
+                "keystone.gamesession.clusters": {
+                    "HN1": {
+                        "bypass": "https://hn1-k8s-sgp.lol.qq.com:21019/login-bypass",
+                        "queue": "https://hn1-k8s-sgp.lol.qq.com:21019/login-queue",
+                        "session": "https://hn1-k8s-sgp.lol.qq.com:21019/session-external"
+                    }
+                },
+                "keystone.lifecycle.diagnostics_interval": 0,
+                "keystone.loyalty.endpoints": {
+                    "pcbStatus": ""
+                },
+                "keystone.loyalty.netbar.game_ids": {
+                    "league_of_legends": "120"
+                },
+                "keystone.loyalty.netbar_token_enabled": true,
+                "keystone.loyalty.standalone.config": {
+                    "mock_game.integration-test": {
+                        "backendUrl": "https://hn1-k8s-sgp.lol.qq.com:21019",
+                        "enabled": false,
+                        "heartbeatInterval": 180,
+                        "telemetryEnabled": false,
+                        "webRequestInitialRetryDelayInMilliSec": 100,
+                        "webRequestMaxRetryDelayInMilliSec": 1000,
+                        "webRequestRetryCount": 3,
+                        "webRequestTimeoutInSec": 10
+                    }
+                },
+                "keystone.loyalty.standalone_enabled": {
+                    "league_of_legends": false,
+                    "lion": false,
+                    "mock_game": false,
+                    "valorant": false
+                },
+                "keystone.mailbox.clusters": {
+                    "default": "https://hn1-k8s-sgp.lol.qq.com:21019"
+                },
+                "keystone.player-account.playerAccountFallbackURLs": [
+                    "https://prod-sh-rso.lol.qq.com:3001",
+                    "https://prod-gz-rso.lol.qq.com:3001",
+                    "https://prod-tj-rso.lol.qq.com:3001",
+                    "https://prod-cq-rso.lol.qq.com:3001"
+                ],
+                "keystone.player-account.playerAccountServiceURL": "https://prod-rso.lol.qq.com:3001",
+                "keystone.player-preferences.enabled": true,
+                "keystone.product-integration.use_login_token": true,
+                "keystone.products.teamfighttactics.full_name": "Teamfight Tactics",
+                "keystone.products.teamfighttactics.patchlines.Tencent": {
+                    "locale_data": {
+                        "available_locales": [
+                            "ar_AE",
+                            "cs_CZ",
+                            "de_DE",
+                            "el_GR",
+                            "en_US",
+                            "es_ES",
+                            "es_MX",
+                            "fr_FR",
+                            "hu_HU",
+                            "id_ID",
+                            "it_IT",
+                            "ja_JP",
+                            "ko_KR",
+                            "pl_PL",
+                            "pt_BR",
+                            "ro_RO",
+                            "ru_RU",
+                            "th_TH",
+                            "tr_TR",
+                            "vi_VN",
+                            "zh_CN",
+                            "zh_TW"
+                        ],
+                        "default_locale": "en_US"
+                    },
+                    "metadata": {
+                        "default": {
+                            "alias": {
+                                "patchline_id": "",
+                                "platforms": null,
+                                "product_id": ""
+                            },
+                            "client_product_type": "riot_game",
+                            "content_paths": {
+                                "loc": "https://teamfighttactics.scd.riotcdn.net/channels/internal/rccontent/loc",
+                                "themes": "https://teamfighttactics.scd.riotcdn.net/channels/internal/rccontent/theme"
+                            },
+                            "default_theme_manifest": "https://teamfighttactics.scd.riotcdn.net/channels/internal/rccontent/theme/manifest.json",
+                            "full_name": "Teamfight Tactics Tencent",
+                            "path_name": "TFT",
+                            "product_dependency": {
+                                "patchline_id": "",
+                                "product_id": ""
+                            },
+                            "rso_claims": [
+                                "rgn_prepbe"
+                            ],
+                            "rso_client_id": "teamfighttactics-client",
+                            "theme_manifest": "https://teamfighttactics.scd.riotcdn.net/channels/internal/rccontent/theme/manifest.json"
+                        },
+                        "installer": {
+                            "alias": {
+                                "patchline_id": "",
+                                "platforms": null,
+                                "product_id": ""
+                            },
+                            "product_dependency": {
+                                "patchline_id": "",
+                                "product_id": ""
+                            }
+                        }
+                    },
+                    "platforms": {
+                        "win": {
+                            "auto_patch": false,
+                            "configurations": [
+                                {
+                                    "allowed_http_fallback_hostnames": null,
+                                    "bundles_url": "",
+                                    "dependencies": [],
+                                    "entitlements": null,
+                                    "excluded_paths": [
+                                        "TFT/Saved"
+                                    ],
+                                    "id": "default",
+                                    "launchable_on_update_fail": false,
+                                    "metadata": {
+                                        "alias": {
+                                            "patchline_id": "",
+                                            "platforms": null,
+                                            "product_id": ""
+                                        },
+                                        "product_dependency": {
+                                            "patchline_id": "",
+                                            "product_id": ""
+                                        }
+                                    },
+                                    "patch_artifacts": [
+                                        {
+                                            "excluded_paths": null,
+                                            "id": "teamfighttactics",
+                                            "patchsieve": {
+                                                "parameters": {
+                                                    "artifact_type_id": "Test-Client",
+                                                    "platform": "Win64"
+                                                },
+                                                "product": "teamfighttactics",
+                                                "version_set": "dev-main"
+                                            },
+                                            "required_for_launch": true,
+                                            "tags": [],
+                                            "type": "patchsieve"
+                                        }
+                                    ],
+                                    "patch_notes_url": "",
+                                    "patch_url": "",
+                                    "secondary_patchlines": null,
+                                    "seed_url": "",
+                                    "tags": []
+                                }
+                            ],
+                            "dependencies": null,
+                            "deprecated_cloudfront_id": "",
+                            "icon_path": "https://teamfighttactics.scd.riotcdn.net/channels/internal/rccontent/theme/icon.ico",
+                            "install_dir": "TFT",
+                            "launcher": {
+                                "arguments": null,
+                                "component_id": "",
+                                "executables": {
+                                    "app": "",
+                                    "exe": ""
+                                }
+                            }
+                        }
+                    },
+                    "version": ""
+                },
+                "keystone.products.teamfighttactics.patchlines.dev_continuous": {
+                    "locale_data": {
+                        "available_locales": [
+                            "ar_AE",
+                            "cs_CZ",
+                            "de_DE",
+                            "el_GR",
+                            "en_US",
+                            "es_ES",
+                            "es_MX",
+                            "fr_FR",
+                            "hu_HU",
+                            "id_ID",
+                            "it_IT",
+                            "ja_JP",
+                            "ko_KR",
+                            "pl_PL",
+                            "pt_BR",
+                            "ro_RO",
+                            "ru_RU",
+                            "th_TH",
+                            "tr_TR",
+                            "vi_VN",
+                            "zh_CN",
+                            "zh_TW"
+                        ],
+                        "default_locale": "en_US"
+                    },
+                    "metadata": {
+                        "default": {
+                            "alias": {
+                                "patchline_id": "",
+                                "platforms": null,
+                                "product_id": ""
+                            },
+                            "client_product_type": "riot_game",
+                            "content_paths": {
+                                "loc": "https://teamfighttactics.scd.riotcdn.net/channels/internal/rccontent/loc",
+                                "themes": "https://teamfighttactics.scd.riotcdn.net/channels/internal/rccontent/theme"
+                            },
+                            "default_theme_manifest": "https://teamfighttactics.scd.riotcdn.net/channels/internal/rccontent/theme/manifest.json",
+                            "full_name": "Teamfight Tactics Dev Continuous",
+                            "path_name": "TFT",
+                            "product_dependency": {
+                                "patchline_id": "",
+                                "product_id": ""
+                            },
+                            "rso_claims": [
+                                "rgn_prepbe"
+                            ],
+                            "rso_client_id": "teamfighttactics-client",
+                            "theme_manifest": "https://teamfighttactics.scd.riotcdn.net/channels/internal/rccontent/theme/manifest.json"
+                        },
+                        "installer": {
+                            "alias": {
+                                "patchline_id": "",
+                                "platforms": null,
+                                "product_id": ""
+                            },
+                            "product_dependency": {
+                                "patchline_id": "",
+                                "product_id": ""
+                            }
+                        }
+                    },
+                    "platforms": {
+                        "win": {
+                            "auto_patch": false,
+                            "configurations": [
+                                {
+                                    "allowed_http_fallback_hostnames": null,
+                                    "bundles_url": "",
+                                    "dependencies": [],
+                                    "entitlements": null,
+                                    "excluded_paths": [
+                                        "TFT/Saved"
+                                    ],
+                                    "id": "default",
+                                    "launchable_on_update_fail": false,
+                                    "metadata": {
+                                        "alias": {
+                                            "patchline_id": "",
+                                            "platforms": null,
+                                            "product_id": ""
+                                        },
+                                        "product_dependency": {
+                                            "patchline_id": "",
+                                            "product_id": ""
+                                        }
+                                    },
+                                    "patch_artifacts": [
+                                        {
+                                            "excluded_paths": null,
+                                            "id": "teamfighttactics",
+                                            "patchsieve": {
+                                                "parameters": {
+                                                    "artifact_type_id": "Test-Client",
+                                                    "platform": "Win64"
+                                                },
+                                                "product": "teamfighttactics",
+                                                "version_set": "dev-main"
+                                            },
+                                            "required_for_launch": true,
+                                            "tags": [],
+                                            "type": "patchsieve"
+                                        }
+                                    ],
+                                    "patch_notes_url": "",
+                                    "patch_url": "",
+                                    "secondary_patchlines": null,
+                                    "seed_url": "",
+                                    "tags": []
+                                }
+                            ],
+                            "dependencies": null,
+                            "deprecated_cloudfront_id": "",
+                            "icon_path": "https://teamfighttactics.scd.riotcdn.net/channels/internal/rccontent/theme/icon.ico",
+                            "install_dir": "TFT",
+                            "launcher": {
+                                "arguments": null,
+                                "component_id": "",
+                                "executables": {
+                                    "app": "",
+                                    "exe": ""
+                                }
+                            }
+                        }
+                    },
+                    "version": ""
+                },
+                "keystone.riot-kv.enabled": false,
+                "keystone.riot_login.default_trust_level": "always_trusted",
+                "keystone.rso-authenticator.failover_urls": [
+                    "https://prod-sh-rso.lol.qq.com:3010",
+                    "https://prod-gz-rso.lol.qq.com:3010",
+                    "https://prod-tj-rso.lol.qq.com:3010",
+                    "https://prod-cq-rso.lol.qq.com:3010"
+                ],
+                "keystone.rso-authenticator.service_url": "https://prod-rso.lol.qq.com:3010",
+                "keystone.rso_auth.configured-auth-max-retries.partner": 8,
+                "keystone.rso_auth.enable_remember_me": false,
+                "keystone.rso_auth.enable_token_grant_direct_token_exchange": true,
+                "keystone.rso_auth.fallback_urls": [
+                    "https://prod-sh-rso.lol.qq.com:3000",
+                    "https://prod-gz-rso.lol.qq.com:3000",
+                    "https://prod-tj-rso.lol.qq.com:3000",
+                    "https://prod-cq-rso.lol.qq.com:3000"
+                ],
+                "keystone.rso_auth.url": "https://prod-rso.lol.qq.com:3000",
+                "keystone.rso_auth.use_new_login_api": false,
+                "keystone.rso_auth.use_new_login_api_with_partner_auth": false,
+                "keystone.telemetry.heartbeat_interval": 0,
+                "keystone.telemetry.heartbeat_products": false,
+                "keystone.telemetry.newrelic_api_key": "",
+                "keystone.telemetry.newrelic_events_v2_enabled": false,
+                "keystone.telemetry.newrelic_metrics_v1_enabled": false,
+                "keystone.telemetry.newrelic_schemaless_events_v2_enabled": false,
+                "lol.client_settings.bots.eog.queues_to_show_fake_challenges": [
+                    430,
+                    450,
+                    480,
+                    490
+                ],
+                "lol.client_settings.bots.eog.queues_to_show_selected_positions": [
+                    450,
+                    480,
+                    490
+                ],
+                "lol.client_settings.champ_mastery.lcm_enabled": true,
+                "lol.client_settings.champ_mastery.lcm_sets_enabled": false,
+                "lol.client_settings.champ_select.enable_ability_previews": true,
+                "lol.client_settings.champion_select.enable_asset_swap": false,
+                "lol.client_settings.chat.use_multi_user_jwt": true,
+                "lol.client_settings.chat.use_proxy_to_riot_client": true,
+                "lol.client_settings.clash.eosCelebrationEnabled": true,
+                "lol.client_settings.client_navigability.activity_center_config": {
+                    "client_navigation_enabled": true,
+                    "enabled": true
+                },
+                "lol.client_settings.client_navigability.activity_center_refresh_time": 1736452800,
+                "lol.client_settings.client_navigability.base_url": "override",
+                "lol.client_settings.client_navigability.client_nav_path": "override",
+                "lol.client_settings.client_navigability.eog_seasons_enabled": true,
+                "lol.client_settings.client_navigability.info_hub_disabled": true,
+                "lol.client_settings.client_navigability.objectives_override": {
+                    "8e7baa59-a5d9-4ff2-8dd8-6554acc6b373": {
+                        "endDate": "2025-06-25T10:00:00Z",
+                        "isActive": true,
+                        "startDate": "2025-04-28T19:00:00Z"
+                    }
+                },
+                "lol.client_settings.client_navigability.page_content_path": "override",
+                "lol.client_settings.client_navigability.seasons_objectives": true,
+                "lol.client_settings.client_navigability.seasons_objectives_v2_enabled": true,
+                "lol.client_settings.client_navigability.tencent_experience": {
+                    "activity_center_endpoint": "https://lol.qq.com/client/v3/index.html",
+                    "info_hub_endpoint": "https://lol.qq.com/client/v3/info.html"
+                },
+                "lol.client_settings.client_system_state.use_operational_config": true,
+                "lol.client_settings.collections.champ_mastery_puuid_enabled": true,
+                "lol.client_settings.collections.lcm_eat_enabled": false,
+                "lol.client_settings.collections.newEmoteWheelEnabled": true,
+                "lol.client_settings.crash_reporter": "none",
+                "lol.client_settings.diagnostic_assistant.cookieEnable": true,
+                "lol.client_settings.diagnostic_assistant.enabled": true,
+                "lol.client_settings.diagnostic_assistant.getTipsStateURL": "https://prod-diagnostic.lol.qq.com:8081/diagnostic-assistant-service/v1/get-tips-state",
+                "lol.client_settings.diagnostic_assistant.serviceKey": "diagnostic_assistant",
+                "lol.client_settings.disable_lcds": true,
+                "lol.client_settings.display_legacy_patch_numbers": true,
+                "lol.client_settings.event_hub.submenu": {
+                    "enabled": true
+                },
+                "lol.client_settings.event_shop.easier_navigation_enabled": true,
+                "lol.client_settings.event_shop.enable_minimize_reward_track": true,
+                "lol.client_settings.event_shop.multi_purchase_modal_enabled": true,
+                "lol.client_settings.event_shop.pass_purchase_modal_enabled": false,
+                "lol.client_settings.experience.webview_scan_enabled": true,
+                "lol.client_settings.honor": {
+                    "Enabled": true,
+                    "HonorSuggestionsEnabled": true,
+                    "HonorVisibilityEnabled": true,
+                    "RecallRewardEnabled": true,
+                    "SecondsToVote": 40,
+                    "UseHonorInPostgamePlugin": true
+                },
+                "lol.client_settings.honor.CeremonyV3Enabled": true,
+                "lol.client_settings.hub_redirect_override": {
+                    "enabled": true,
+                    "routeKey": "SHOW_HOME"
+                },
+                "lol.client_settings.league_edge.enabled_services": {
+                    "AccountVerification": true,
+                    "CareerStats": true,
+                    "ChampionMastery": true,
+                    "Clash": true,
+                    "EndOfGameStats": true,
+                    "GSMv3": true,
+                    "GameAgnosticMatchHistory": true,
+                    "Leagues": true,
+                    "Missions": true,
+                    "Parties": true,
+                    "PlayerBehavior": true,
+                    "PublishingContent": true,
+                    "Summoner": true,
+                    "Tastes": true,
+                    "Teambuilder": true
+                },
+                "lol.client_settings.league_edge.url": "https://hn1-k8s-sgp.lol.qq.com:21019",
+                "lol.client_settings.loadouts.gsmLoadoutsUrl": "/gsm/v1",
+                "lol.client_settings.loadouts.useGsm": true,
+                "lol.client_settings.login.max_displayed_position": 100000,
+                "lol.client_settings.login.max_wait_time_seconds": 1800,
+                "lol.client_settings.loot.loot_milestones_enabled": true,
+                "lol.client_settings.loot.mass_disenchant": {
+                    "enabled": true,
+                    "maxLootItemsSizeMassCraft": 50
+                },
+                "lol.client_settings.match_history.gamhs.enabled": true,
+                "lol.client_settings.match_history.recently_played_summoners.recently_played_num_games": 20,
+                "lol.client_settings.nacho.active_banners": {
+                    "bannerList": [
+                        {
+                            "catalogEntryId": "30fb38c0-6b78-4166-bf29-6d7b5f9fe0d3",
+                            "comment": "CampaignManagerDropTable",
+                            "storeId": "28304fdb-3f75-4a68-96ac-c63f12042c73",
+                            "tokenCatalogEntryId": "78caa2ef-c43c-4f53-817a-8a6384bee252"
+                        }
+                    ],
+                    "enabled": true
+                },
+                "lol.client_settings.navigation.enableCategoriesDisplay": true,
+                "lol.client_settings.navigation.enableRewardsProgram": true,
+                "lol.client_settings.navigation.navBarDisplayMode": "TEXT_AND_ICONS",
+                "lol.client_settings.paw.enableRPTopUp": true,
+                "lol.client_settings.payments.paymentsMode": "TENCENT",
+                "lol.client_settings.perks.runeRecommenderEnabled": true,
+                "lol.client_settings.perks.unlockAllRunePageFunctionality": true,
+                "lol.client_settings.perks.useDefaultPerksPages": false,
+                "lol.client_settings.perks.use_sgp_contract": true,
+                "lol.client_settings.player_behavior.display_login_text_chat_restrictions": false,
+                "lol.client_settings.player_platform_edge.enabled": true,
+                "lol.client_settings.player_platform_edge.url": "https://hn1-k8s-sgp.lol.qq.com:21019",
+                "lol.client_settings.ranked.challenger_ladder_enabled_queues": [
+                    "RANKED_SOLO_5x5",
+                    "RANKED_FLEX_SR",
+                    "RANKED_PREMADE_5x5"
+                ],
+                "lol.client_settings.ranked.top_rated_ladders_enabled": [],
+                "lol.client_settings.replays.gamhs.enabled": true,
+                "lol.client_settings.reward_track.scrolling_arrows_enabled": true,
+                "lol.client_settings.rewards_program_boosts": {
+                    "144e6471-61e0-46a2-9416-a31cae637f3a": 500,
+                    "32f1a2e6-6de4-4496-8a2a-b78358d73286": 20,
+                    "3c16a6c0-d71d-4d8e-ba89-dd3940e3e9b7": 400,
+                    "5941a1e4-1cd2-4490-be0a-79308036d9b1": 30,
+                    "5df661ea-a6d1-4f04-9850-67431b2917c5": 200,
+                    "a1a2c5d4-5050-4a5b-0c9d-e0f4a2b3c4d5": 50,
+                    "b1a2c3d4-1010-4a5b-8c9d-e0f1a2b3c4d5": 10,
+                    "b1a6c6d4-6060-4e5b-5c9d-e0f1a2b3c4d5": 60,
+                    "b2a4cd05-b726-4d05-86cb-fd1bcc1b9835": 300,
+                    "c1a2d4e5-0505-5b6c-9d0e-e0f1a2b3c5f6": 5,
+                    "c1a8c7d4-7070-4f5b-7c9d-b0f7a2b3c4d5": 70,
+                    "d1a5c0d4-a0a0-4b5e-1c9d-e0f1a2b5c4d5": 100,
+                    "d1b2c3d4-1515-4a8f-9e1f-e0f1a2b4d6e7": 15,
+                    "db7b5b30-2fc6-4269-aef2-77ff9d4a756c": 40,
+                    "e1a0c8d4-8080-4d5b-9c9d-e0f1a0b3c4d5": 80,
+                    "f1a4c9d4-9090-4a5b-0c9d-e0f1a2b3c4d5": 90
+                },
+                "lol.client_settings.rms.use_proxy_to_riot_client": true,
+                "lol.client_settings.rso_auth.use_proxy_to_riot_client": true,
+                "lol.client_settings.sanctum.active_banners": {
+                    "enabled": true
+                },
+                "lol.client_settings.sanctum.isNewSanctumEnabled": true,
+                "lol.client_settings.servicesapi.summoner_profiles_client_fetch.enabled": true,
+                "lol.client_settings.shared.titleFilterEnabled": true,
+                "lol.client_settings.show_april_fools_dialog": true,
+                "lol.client_settings.show_dx11_notification_on_every_startup": true,
+                "lol.client_settings.show_legacy_patch_numbers_setting": false,
+                "lol.client_settings.spectator.spectateBySummonerIdEnabled": true,
+                "lol.client_settings.spectator.use_spectator_key": true,
+                "lol.client_settings.startup.home_hubs_waits": {
+                    "additionalWait": 0,
+                    "initialWait": 10
+                },
+                "lol.client_settings.startup.should_show_progress_bar_text": true,
+                "lol.client_settings.startup.should_wait_for_home_hubs": true,
+                "lol.client_settings.store.allowedPurchaseWidgetTypes": [
+                    {
+                        "inventoryType": "STATSTONE"
+                    },
+                    {
+                        "inventoryType": "CHAMPION_SKIN"
+                    },
+                    {
+                        "inventoryType": "CHAMPION"
+                    }
+                ],
+                "lol.client_settings.store.bundlesUsingPaw": [
+                    99901460,
+                    99901461,
+                    99901462,
+                    99901470,
+                    79900242,
+                    99901480,
+                    99901481,
+                    99901482
+                ],
+                "lol.client_settings.store.customPageFiltersMap": {
+                    "chromas": {
+                        "filterGroups": [
+                            {
+                                "allowMultiSelect": true,
+                                "filterOp": "AND",
+                                "filters": [
+                                    {
+                                        "id": "ITEM_TAG_CHAMPION_OWNED",
+                                        "value": "CHAMPION_requirement_owned"
+                                    },
+                                    {
+                                        "id": "ITEM_TAG_SKIN_OWNED",
+                                        "value": "CHAMPION_SKIN_requirement_owned"
+                                    }
+                                ],
+                                "title": "OWNERSHIP",
+                                "type": "FILTER"
+                            },
+                            {
+                                "allowMultiSelect": true,
+                                "filterOp": "AND",
+                                "filters": [
+                                    {
+                                        "id": "ITEM_TAG_SOLD_FOR_BE",
+                                        "value": "has-be-price"
+                                    }
+                                ],
+                                "title": "FILTER_TITLE_SALE_TYPE",
+                                "type": "FILTER"
+                            }
+                        ],
+                        "sortGroup": {
+                            "filters": [
+                                {
+                                    "id": "SORT_BY_RELEASE_DATE",
+                                    "key": "SORT_BY_RELEASE_DATE_DESC",
+                                    "sortDir": "desc",
+                                    "value": "release-date"
+                                },
+                                {
+                                    "id": "SORT_BY_RELEASE_DATE",
+                                    "key": "SORT_BY_RELEASE_DATE_ASC",
+                                    "sortDir": "asc",
+                                    "value": "release-date"
+                                },
+                                {
+                                    "id": "SORT_BY_RP",
+                                    "key": "SORT_BY_RP_DESC",
+                                    "sortDir": "desc",
+                                    "value": "price-rp"
+                                },
+                                {
+                                    "id": "SORT_BY_RP",
+                                    "key": "SORT_BY_RP_ASC",
+                                    "sortDir": "asc",
+                                    "value": "price-rp"
+                                },
+                                {
+                                    "id": "SORT_BY_IP",
+                                    "key": "SORT_BY_IP_DESC",
+                                    "sortDir": "desc",
+                                    "value": "price-ip"
+                                },
+                                {
+                                    "id": "SORT_BY_IP",
+                                    "key": "SORT_BY_IP_ASC",
+                                    "sortDir": "asc",
+                                    "value": "price-ip"
+                                },
+                                {
+                                    "id": "SORT_BY_ALPHA",
+                                    "key": "SORT_BY_ALPHA_DESC",
+                                    "sortDir": "desc",
+                                    "value": "name"
+                                },
+                                {
+                                    "id": "SORT_BY_ALPHA",
+                                    "key": "SORT_BY_ALPHA_ASC",
+                                    "sortDir": "asc",
+                                    "value": "name"
+                                }
+                            ],
+                            "title": "SORT_BY",
+                            "type": "SORT_BY"
+                        }
+                    }
+                },
+                "lol.client_settings.store.enableGiftingMessages": true,
+                "lol.client_settings.store.filterUnlocalizedHextechContents": false,
+                "lol.client_settings.store.hideCurrencyStringInRpModal": false,
+                "lol.client_settings.store.hidePurchaseModalQuantityControl": false,
+                "lol.client_settings.store.lcu.disableCapRMS": false,
+                "lol.client_settings.store.lcu.enableCodesPage": false,
+                "lol.client_settings.store.lcu.enableDropRatesInPurchaseModal": false,
+                "lol.client_settings.store.lcu.enableFetchOffers": true,
+                "lol.client_settings.store.lcu.enableGifting": true,
+                "lol.client_settings.store.lcu.enableHextechItems": true,
+                "lol.client_settings.store.lcu.enablePurchaseHistory": true,
+                "lol.client_settings.store.lcu.enableRPPurchase": true,
+                "lol.client_settings.store.lcu.enableSummonerNameChange": true,
+                "lol.client_settings.store.lcu.enableTransfers": true,
+                "lol.client_settings.store.lcu.enabled": true,
+                "lol.client_settings.store.lcu.lookupMissingCatalogItemKeys": true,
+                "lol.client_settings.store.lcu.paymentsGiftingViaPuuid": true,
+                "lol.client_settings.store.lcu.personalizedOffersConfirmationEnabled": false,
+                "lol.client_settings.store.lcu.playerGiftingNotificationsEnabled": true,
+                "lol.client_settings.store.lcu.useRMS": true,
+                "lol.client_settings.store.mode": "RIOT",
+                "lol.client_settings.store.navTabs": [
+                    {
+                        "name": "featured",
+                        "order": 0,
+                        "title": "HOME_TITLE"
+                    },
+                    {
+                        "name": "champions",
+                        "order": 1,
+                        "sub_nav": [
+                            {
+                                "name": "champions",
+                                "order": 0,
+                                "title": "CHAMPIONS_TITLE"
+                            },
+                            {
+                                "name": "statstones",
+                                "order": 1,
+                                "title": "STATSTONES_TITLE"
+                            },
+                            {
+                                "name": "bundles_champions",
+                                "order": 2,
+                                "title": "BUNDLES_TITLE"
+                            }
+                        ],
+                        "title": "CHAMPIONS_TITLE"
+                    },
+                    {
+                        "name": "skins",
+                        "order": 2,
+                        "sub_nav": [
+                            {
+                                "name": "skins",
+                                "order": 0,
+                                "title": "SKINS_TITLE"
+                            },
+                            {
+                                "name": "chromas",
+                                "order": 1,
+                                "title": "CHROMA_PLURAL"
+                            },
+                            {
+                                "name": "bundles_skins",
+                                "order": 2,
+                                "title": "BUNDLES_TITLE"
+                            }
+                        ],
+                        "title": "SKINS_TITLE"
+                    },
+                    {
+                        "name": "hextech",
+                        "order": 4,
+                        "title": "HEXTECH_ITEMS_TITLE"
+                    },
+                    {
+                        "name": "accessories",
+                        "order": 5,
+                        "page": "emotes",
+                        "sub_nav": [
+                            {
+                                "name": "emotes",
+                                "order": 0,
+                                "title": "EMOTES_TITLE"
+                            },
+                            {
+                                "name": "tickets",
+                                "order": 1,
+                                "title": "TOURNAMENTS_TICKETS_TITLE"
+                            },
+                            {
+                                "name": "ward_skins",
+                                "order": 2,
+                                "title": "WARD_SKINS_TITLE"
+                            },
+                            {
+                                "name": "icons",
+                                "order": 3,
+                                "title": "ICONS_TITLE"
+                            },
+                            {
+                                "name": "boosts",
+                                "order": 4,
+                                "title": "BOOSTS_TITLE"
+                            },
+                            {
+                                "name": "runes",
+                                "order": 5,
+                                "title": "RUNES_TITLE"
+                            },
+                            {
+                                "name": "bundles_accessories",
+                                "order": 6,
+                                "title": "BUNDLES_TITLE"
+                            }
+                        ],
+                        "title": "ACCESSORIES_SKINS_TITLE"
+                    }
+                ],
+                "lol.client_settings.store.rpSettings": {
+                    "redirectCodeToPayLetter": true
+                },
+                "lol.client_settings.store.skipStorefrontRunningValidation": true,
+                "lol.client_settings.store.tencent_storefront": "https://lol.qq.com/act/mall/index-list.html?worldid=1&invalidParam1=1",
+                "lol.client_settings.store.useStorefrontClientConfiguration": true,
+                "lol.client_settings.store.use_local_storefront": false,
+                "lol.client_settings.summoner.is_tagline_customizable": false,
+                "lol.client_settings.summoner.player_name_mode": "ALIAS",
+                "lol.client_settings.summoner.profile_privacy_feature_flag": "ENABLED",
+                "lol.client_settings.team_builder.pass_summoner_account_id_with_afk_readiness": true,
+                "lol.client_settings.tencent_win7_os_check_enabled": true,
+                "lol.client_settings.tft.cap_missions_enabled": true,
+                "lol.client_settings.tft.level_purchasing_enabled": true,
+                "lol.client_settings.tft.new_tab.enabled": true,
+                "lol.client_settings.tft.new_tab.overrideUrl": "https://lol.qq.com/tftclientv2/tftu/index.html",
+                "lol.client_settings.tft.set17_extension_config": {
+                    "enabled": true,
+                    "hextech_tft_queue_ids": [
+                        6110,
+                        1210
+                    ],
+                    "tftu_queue_entries": [
+                        {
+                            "description": "game_select_category_description_kpvp_22_tft_1090",
+                            "title": "ready_check_queue_type_NORMAL_TFT"
+                        },
+                        {
+                            "description": "game_select_category_description_kpvp_22_tft_1100",
+                            "title": "ready_check_queue_type_RANKED_TFT"
+                        },
+                        {
+                            "description": "game_select_category_description_kpvp_22_tft_1160",
+                            "title": "ready_check_queue_type_RANKED_TFT_DOUBLE_UP"
+                        },
+                        {
+                            "description": "game_select_category_description_kpvp_22_tft_1220",
+                            "title": "ready_check_queue_type_PVE_PUZZLE_TFT"
+                        }
+                    ]
+                },
+                "lol.client_settings.tft.tft_claimall_enabled": true,
+                "lol.client_settings.tft.tft_content_retiering": {
+                    "disabledContent": [],
+                    "disabledFeature": [],
+                    "disabledRarity": [],
+                    "disabledScene": [],
+                    "disabledTag": [],
+                    "enabled": true
+                },
+                "lol.client_settings.tft.tft_direct_to_hub": false,
+                "lol.client_settings.tft.tft_events": {
+                    "promoButtons": [],
+                    "subNavTabs": []
+                },
+                "lol.client_settings.tft.tft_hub_footer_colors": {
+                    "bottomColor": "#436cdf",
+                    "lineColor": "#66d9ff",
+                    "topColor": "#152846"
+                },
+                "lol.client_settings.tft.tft_loadouts_disabled_content": {
+                    "contentIds": []
+                },
+                "lol.client_settings.tft.tft_loadouts_disabled_content_by_queue": {
+                    "1210": {
+                        "contentIds": [
+                            "4185abde-0e4c-4e62-ab40-f76305336260",
+                            "3d6ab82a-0ae6-4c1d-bb55-dcbb45d30c1c",
+                            "0d0c7a49-37cf-4f7d-8387-2ca1e5ba5e47",
+                            "208af869-30b6-4f77-906e-b3d9caad3216"
+                        ]
+                    },
+                    "6110": {
+                        "contentIds": [
+                            "4185abde-0e4c-4e62-ab40-f76305336260",
+                            "3d6ab82a-0ae6-4c1d-bb55-dcbb45d30c1c",
+                            "0d0c7a49-37cf-4f7d-8387-2ca1e5ba5e47",
+                            "208af869-30b6-4f77-906e-b3d9caad3216"
+                        ]
+                    }
+                },
+                "lol.client_settings.tft.tft_loadouts_favorites": true,
+                "lol.client_settings.tft.tft_loadouts_favorites_max": {
+                    "max": 30
+                },
+                "lol.client_settings.tft.tft_loadouts_sortByLastAcquired": true,
+                "lol.client_settings.tft.tft_loadouts_v2_enabled": true,
+                "lol.client_settings.tft.tft_news_hub": {
+                    "enabled": true,
+                    "url": "https://lol.qq.com/act/a20240328tftraiders/main.html"
+                },
+                "lol.client_settings.tft.tft_pass_enabled": true,
+                "lol.client_settings.tft.tft_playbook": {
+                    "enabled": false
+                },
+                "lol.client_settings.tft.tft_rotational_shop": {
+                    "contentPreviewConfig": {
+                        "baseURL": "https://champion.lol.qq.com/tft_video/{videoID}.mp4?",
+                        "enabled": true,
+                        "overrides": {},
+                        "queryParams": {}
+                    },
+                    "contentPreviewThumbnailConfig": {
+                        "baseURL": "https://champion.lol.qq.com/tft_video/{videoID}.mp4?autoplay=false",
+                        "enabled": true,
+                        "overrides": {},
+                        "queryParams": {}
+                    },
+                    "enabled": true,
+                    "eventsMusicDisabled": true,
+                    "eventsStoreData": {
+                        "storeTabVideoOne": "https://champion.lol.qq.com/tft_video/TFT_15.24B_Explainer_Chibi Crystal Rose Gwen and Boom Combo_Store Preview.mp4",
+                        "storeTabVideoTwo": "https://champion.lol.qq.com/tft_video/TFT_15.24B_Explainer_Gwen and Arena Combo_Store Preview.mp4"
+                    },
+                    "eventsStoreEnabled": true,
+                    "littleLegendsUpgradeEnabled": true,
+                    "navs": [
+                        {
+                            "enabled": false,
+                            "name": "events",
+                            "supportedCurrencies": [
+                                "686fa0fd-5138-52a0-bf58-eeab665eb93b"
+                            ]
+                        },
+                        {
+                            "enabled": true,
+                            "name": "mythic",
+                            "supportedCurrencies": [
+                                "686fa0fd-5138-52a0-bf58-eeab665eb93b"
+                            ]
+                        },
+                        {
+                            "enabled": true,
+                            "name": "seasonal",
+                            "supportedCurrencies": [
+                                "db40bd66-f3ac-5bca-a104-2eebca8cc1d2"
+                            ]
+                        },
+                        {
+                            "enabled": true,
+                            "name": "evergreen",
+                            "supportedCurrencies": [
+                                "ee2b5bcb-83f0-5d53-a430-b7ef41c4f90f"
+                            ]
+                        },
+                        {
+                            "enabled": true,
+                            "name": "history",
+                            "supportedCurrencies": [
+                                "ee2b5bcb-83f0-5d53-a430-b7ef41c4f90f"
+                            ]
+                        }
+                    ],
+                    "refund": {
+                        "allowedTypes": [],
+                        "enabled": false,
+                        "thresholdDays": 14
+                    },
+                    "showToSLinks": false,
+                    "uiToggleEnabled": true
+                },
+                "lol.client_settings.tft.tft_teamPlanner_endOfGameImport": true,
+                "lol.client_settings.tft.tft_teamPlanner_teamCodes": true,
+                "lol.client_settings.tft.tft_team_planner": {
+                    "enabled": true,
+                    "globalNameSanitizationEnabled": true,
+                    "multipleSetsEnabled": true,
+                    "multipleTeamsEnabled": true,
+                    "newPlayerPreferenceTypeEnabled": false,
+                    "tencentNameCheckEnabled": true
+                },
+                "lol.client_settings.tft.tft_troves": {
+                    "bannerList": [
+                        {
+                            "comment": "Chibi Heartsteel Sett",
+                            "id": "6d7653a3-b5e8-45a1-becb-e6d33ee6a3ca",
+                            "version": 2
+                        },
+                        {
+                            "comment": "Chibi K/DA Superfan Neeko",
+                            "id": "c0f15d33-00da-4918-ba49-34d9d37d7d05",
+                            "version": 2
+                        },
+                        {
+                            "comment": "Chibi K/DA Seraphine",
+                            "id": "80cc4ec0-e016-4810-ae1f-89ed1cd4353d",
+                            "version": 2
+                        },
+                        {
+                            "comment": "BA Katarina",
+                            "id": "55c80e4d-77b5-45f8-9509-90c190145f7c",
+                            "version": 2
+                        },
+                        {
+                            "comment": "High Noon Senna Unbound",
+                            "id": "a5e8fcbb-eb85-400b-a30b-a5716124c2ed",
+                            "version": 2
+                        }
+                    ],
+                    "capCatalogEnabled": true,
+                    "enabled": true,
+                    "shoppeOddsTreeEnabled": true,
+                    "tokensItemId": 82,
+                    "tokensOfferId": "6d4955d5-1e62-43c7-a616-fce9ce518dad",
+                    "trovesShopV3LayoutEnabled": true
+                },
+                "lol.client_settings.tft_event_pve_enabled": true,
+                "lol.client_settings.tft_pass_enabled": true,
+                "lol.client_settings.tft_pass_ids": {
+                    "battlePassId": "e2a1308c-a96f-4ab6-8e23-ca625d0ce14c",
+                    "eventPassId": "",
+                    "skillTreePassId": ""
+                },
+                "lol.client_settings.tft_skill_tree_enabled": false,
+                "lol.client_settings.tracing.payloads_enabled": true,
+                "lol.client_settings.vanguard.daysToReshowModal": 0,
+                "lol.client_settings.voice.use_proxy_to_riot_client": true,
+                "lol.game_client_settings.patch_notes_url_override": "https://lol.qq.com/gicp/news/662/37103937.html",
+                "lol.game_client_settings.queues_displayed": [
+                    2210,
+                    6110,
+                    1090,
+                    1100,
+                    1160,
+                    1130,
+                    1110,
+                    6120,
+                    1220,
+                    1230
+                ],
+                "lol.game_client_settings.return_to_lol_button_enabled": {
+                    "enabled": false
+                },
+                "lol.game_client_settings.tft.tft_loadouts_disabled_content": {
+                    "contentIds": [
+                        "a6b8264c-7a9e-4cae-9cec-ed671c5512e5",
+                        "f8f09ff5-c5ae-48fb-afa8-25afabe26896",
+                        "4d47f241-ecac-4822-97e6-1586b7787c9a",
+                        "74f7fe17-f9a2-42a6-a8f7-7e8d9cec91b8",
+                        "e1cffb86-2c94-46b7-b16c-f97162cf1962",
+                        "dbcb113f-db3b-4fba-9818-f67786201396",
+                        "d90c8331-769e-4e51-a174-d934aee246ca",
+                        "7276eb5f-e544-4a78-bd37-1e6c9b036211",
+                        "9662a737-b376-4f28-a1b9-d04e11717649",
+                        "261d8fbb-a19a-4559-94ee-9bd40259bb57",
+                        "0f67a5ae-3c6e-4c52-a815-a79fd5f4e4fc",
+                        "c054e445-f60f-43ed-9e97-2b83e040923f",
+                        "75c060a0-872c-410a-86dd-0059b857fab0",
+                        "d84dfc43-6e6b-4b24-9bd7-d45da50bd6d5"
+                    ]
+                },
+                "lol.game_client_settings.tft_pass_enabled": true,
+                "lol.game_client_settings.tft_pass_ids": {
+                    "battlePassId": "e2a1308c-a96f-4ab6-8e23-ca625d0ce14c",
+                    "eventPassId": "",
+                    "npetalentPassId": "55cfa467-3663-4f24-a176-b295b118b8f3",
+                    "setSixteenPassId": "1a2ac968-b7fc-492b-8f30-278ea8f70650",
+                    "skillTreePassId": ""
+                },
+                "lol.game_client_settings.tft_promo_banners": {
+                    "banners": [
+                        {
+                            "comment": "Exalted Chibi Ionic Spark Gwen",
+                            "enabled": true,
+                            "id": "01617d34-2903-4114-a702-06e528b1b906",
+                            "title": "圣堂 离子火花 小小格温",
+                            "url": "https://lol.qq.com/act/summoningcenter/index.html#/?page=a202612038523tftactivity"
+                        },
+                        {
+                            "comment": "Chibi Ionic Spark Aurora",
+                            "enabled": true,
+                            "id": "e94067a5-3493-4b8d-82a6-99659a241820",
+                            "title": "离子火花 小小阿萝拉",
+                            "url": "https://lol.qq.com/act/summoningcenter/index.html#/?page=a20261203ionicsparkaurora"
+                        },
+                        {
+                            "comment": "Chibi Ionic Spark Briar",
+                            "enabled": true,
+                            "id": "448dd131-e5a2-4384-8414-c8e09d911036",
+                            "title": "离子火花 小小贝蕾亚",
+                            "url": "https://lol.qq.com/act/summoningcenter/index.html#/?page=a202612037462tftactivity"
+                        },
+                        {
+                            "comment": "Kila Kila Scramble Sparkle Town",
+                            "enabled": true,
+                            "id": "032e2b26-783c-4da8-a698-ae5e617b025a",
+                            "title": "离子火花闪闪镇",
+                            "url": "https://lol.qq.com/act/summoningcenter/index.html#/?page=a202612039643tftactivity"
+                        },
+                        {
+                            "comment": "K/DA Ahri Unbound",
+                            "enabled": true,
+                            "id": "a0e9be28-3406-41d4-adac-26af1b15e5be",
+                            "title": "K/DA 不朽阿狸",
+                            "url": "https://lol.qq.com/act/summoningcenter/tftu/index.html#/?page=a20261119unboundkdaahri"
+                        }
+                    ],
+                    "enabled": true
+                },
+                "lol.game_client_settings.tft_rotational_shop": {
+                    "enabled": true,
+                    "forceUpgradeEnabled": false,
+                    "tencentRpPurchaseUrl": "https://lol.qq.com/pay/msdk/pay.html",
+                    "useEvergreenStore": true
+                },
+                "lol.game_client_settings.tft_team_planner_save_load_enabled": true,
+                "lol.game_client_settings.tft_troves": {
+                    "enablePullDoubleConfirm": true,
+                    "enabled": true,
+                    "isTencent": true
+                },
+                "lol.hn1.operational.champions.disabledChampionSkins": [],
+                "lol.hn1.operational.champions.freeToPlayChampionRotations": {
+                    "aram": [
+                        103,
+                        127,
+                        30,
+                        115,
+                        48,
+                        887,
+                        92,
+                        240,
+                        110,
+                        21,
+                        31,
+                        516,
+                        166,
+                        56,
+                        267,
+                        89,
+                        17,
+                        22,
+                        13,
+                        86,
+                        45,
+                        163,
+                        63,
+                        910,
+                        164,
+                        122,
+                        421,
+                        58,
+                        29,
+                        15,
+                        57,
+                        106,
+                        105,
+                        950,
+                        147,
+                        888,
+                        800,
+                        517,
+                        50,
+                        268,
+                        72,
+                        150,
+                        41,
+                        254,
+                        81,
+                        42,
+                        54,
+                        27,
+                        245,
+                        203,
+                        143,
+                        201
+                    ],
+                    "arena": [],
+                    "jade": [
+                        60114,
+                        60078,
+                        60005,
+                        60102,
+                        60003,
+                        60013,
+                        60018,
+                        60096,
+                        60025,
+                        60016,
+                        60035,
+                        60076,
+                        60017,
+                        60023,
+                        60062
+                    ],
+                    "newplayer": [
+                        105,
+                        1,
+                        25,
+                        63,
+                        99,
+                        115,
+                        37,
+                        267,
+                        16,
+                        18,
+                        21,
+                        22,
+                        51,
+                        81,
+                        54,
+                        5,
+                        11,
+                        24,
+                        62,
+                        86
+                    ],
+                    "sr": [
+                        103,
+                        127,
+                        30,
+                        115,
+                        48,
+                        887,
+                        92,
+                        240,
+                        110,
+                        21,
+                        31,
+                        516,
+                        166,
+                        56,
+                        267,
+                        89,
+                        17,
+                        22,
+                        13,
+                        86
+                    ]
+                },
+                "lol.hn1.operational.champions.freeToPlayChampionsForNewPlayersMaxLevel": 10,
+                "lol.hn1.operational.champions.globallyDisabledChampions": [],
+                "lol.hn1.operational.legacy.AccountVerification": {
+                    "Enabled": false,
+                    "SettingsEnabled": true,
+                    "TencentPhoneDisplayEnabled": true
+                },
+                "lol.hn1.operational.legacy.Banners": {
+                    "IsEnabledOnProfile": true,
+                    "IsEquipEnabled": true,
+                    "IsOtherSummonersProfileEnabled": true
+                },
+                "lol.hn1.operational.legacy.BotConfigurations": {
+                    "IntermediateInCustoms": false,
+                    "RiotscriptInCustoms": true
+                },
+                "lol.hn1.operational.legacy.CareerStats": {
+                    "StatsEnabled": false
+                },
+                "lol.hn1.operational.legacy.Challenges": {
+                    "ClientState": "Enabled",
+                    "CollectionEnabled": true,
+                    "EnabledInventoryTypes": [
+                        "CHAMPION_SKIN",
+                        "WARD_SKIN",
+                        "CHAMPION",
+                        "TOURNAMENT_LOGO",
+                        "COMPANION",
+                        "EMOTE",
+                        "SUMMONER_ICON",
+                        "ACHIEVEMENT_TITLE"
+                    ],
+                    "LobbyChallengesEnabled": true,
+                    "SeasonalTooltipEnabled": true
+                },
+                "lol.hn1.operational.legacy.ChampionMasteryConfig": {
+                    "ChampionPointQueueTypes": "JADE_RANKED_SOLO_5x5,RANKED_PREMADE_5x5,ARAM_UNRANKED_1x1,ARAM_UNRANKED_2x2,ARAM_UNRANKED_5x5,ARSR,ASCENSION,ASSASSINATE,BILGEWATER,BRAWL,CAP_5x5,ARAM_CLASH,CHERRY,CLASH,HEXAKILL,KING_PORO,NEXUSBLITZ,NORMAL,NORMAL_1x1,NORMAL_3x3,ODIN_UNRANKED,ONEFORALL,ONEFORALL_5x5,PROJECT,RANKED_FLEX_SR,RANKED_FLEX_TT,RANKED_SOLO_1x1,RANKED_SOLO_5x5,RANKED_TEAM_3x3,RANKED_TEAM_5x5,SIEGE,SWIFTPLAY,TEAM_BUILDER_BLIND-5x5,TEAM_BUILDER_DRAFT_UNRANKED_1x1,ULTBOOK,URF,KIWI",
+                    "Enabled": true,
+                    "EndOfGameEnabled": true,
+                    "MaxChampionLevel": 7,
+                    "MinSummonerLevel": 5,
+                    "SupportedQueueTypes": "JADE_RANKED_SOLO_5x5,RANKED_SOLO_5x5,RANKED_TEAM_5x5,CAP_5x5,NORMAL,KING_PORO,ASCENSION,ONEFORALL_5x5,ODIN_UNRANKED,HEXAKILL,ARAM_UNRANKED_5x5,NORMAL_3x3,RANKED_TEAM_3x3,SIEGE,RANKED_FLEX_SR,RANKED_FLEX_TT,ASSASSINATE,ARSR,PROJECT,SNOWURF,GAMEMODEX,CLASH,NEXUSBLITZ,ULTBOOK,URF,KIWI,KIWI_RANKED"
+                },
+                "lol.hn1.operational.legacy.ChampionSelect": {
+                    "AllChampsAvailableInAram": false,
+                    "AlwaysShowRewardIcon": true,
+                    "AutoReconnectEnabled": true,
+                    "CollatorChampionFilterEnabled": true,
+                    "UseOptimizedBotChampionSelectProcessor": false,
+                    "UseOptimizedChampSelectProcessor": false,
+                    "UseOptimizedSpellSelectProcessor": false
+                },
+                "lol.hn1.operational.legacy.Chat": {
+                    "MaximumRosterSize": 400
+                },
+                "lol.hn1.operational.legacy.ChatDomain": {
+                    "ChampSelectDomainName": "champ-select",
+                    "PostGameDomainName": "post-game"
+                },
+                "lol.hn1.operational.legacy.Chroma": {
+                    "IsEnabled": true
+                },
+                "lol.hn1.operational.legacy.ClashConfig": {
+                    "AntiCheatModalEnabled": "true",
+                    "AwardsTabEnabled": true,
+                    "BracketSpectateEnabled": true,
+                    "EnabledState": "Enabled",
+                    "EndOfGameFlowEnabled": true,
+                    "FaqLinkOverride": "http://lol.qq.com/act/a20200413clash/index.html",
+                    "FindTeamViewEnabled": true,
+                    "HonorLevelRequired": 2,
+                    "IconConfig": "{\"logos\":[{\"colors\":{\"1\":1,\"2\":1,\"3\":1,\"4\":1,\"5\":1},\"free\":true,\"id\":1},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":2},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":3},{\"colors\":{\"1\":1,\"2\":1,\"3\":1,\"4\":1,\"5\":1},\"free\":true,\"id\":4},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":5},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":6},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":7},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":8},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":9},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":10},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":11},{\"colors\":{\"1\":1,\"2\":1,\"3\":1,\"4\":1,\"5\":1},\"free\":true,\"id\":12},{\"colors\":{\"1\":1,\"2\":1,\"3\":1,\"4\":1,\"5\":1},\"free\":true,\"id\":13},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":14},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":15},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":16},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":17},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":18},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":19},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":20},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":21},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":22},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":23},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":24},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":25},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":26},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":27},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":28},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":29},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":30},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":31},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":32},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":33},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":34},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":35},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":36},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":37},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":38},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":39},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":40},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":41},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":42},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":43},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":44},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":45},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":46},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":47},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":48},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":49},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":50},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":51},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":52},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":53},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":54},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":55},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":56},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":57},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":58},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":59},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":60},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":61},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":62},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":63},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":64},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":65},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":66},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":67},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"id\":68},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"vpReward\":true,\"id\":69},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"vpReward\":true,\"id\":70},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"vpReward\":true,\"id\":71},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"vpReward\":true,\"id\":72},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"vpReward\":true,\"id\":73},{\"colors\":{\"1\":1,\"2\":2,\"3\":3,\"4\":4,\"5\":5},\"free\":false,\"vpReward\":true,\"id\":74}]}",
+                    "LftEnabled": true,
+                    "LoginModalEnabled": true,
+                    "PremiumTicketsEnabled": true,
+                    "ScoutingEnabled": true,
+                    "StorePageLink": "tickets",
+                    "Visibility": "Hidden"
+                },
+                "lol.hn1.operational.legacy.ClientSystemStates": {},
+                "lol.hn1.operational.legacy.Companions": {
+                    "SelectorInChampSelectEnabled": true
+                },
+                "lol.hn1.operational.legacy.ContextualEducation": {
+                    "Enabled": true,
+                    "MaxTargetSummonerLevel": 10.0,
+                    "TargetMinionsPerWave": 0.4
+                },
+                "lol.hn1.operational.legacy.ContextualEducationURLs": {
+                    "LAST_HIT": "null"
+                },
+                "lol.hn1.operational.legacy.CustomGame": {
+                    "MinorRestrictionsEnabled": true
+                },
+                "lol.hn1.operational.legacy.DisabledChampionSkins": {
+                    "DisabledChampionSkins": [],
+                    "DisabledChromas": []
+                },
+                "lol.hn1.operational.legacy.Emotes": {
+                    "IsEmotePanelEnabled": true
+                },
+                "lol.hn1.operational.legacy.Esports": {
+                    "NotificationsAssetMagickURL": "http://am-a.akamaihd.net/image/?f=",
+                    "NotificationsEnabled": "true",
+                    "NotificationsServiceEndpoint": "http://api.lolesports.com/api/v2/streamgroups",
+                    "NotificationsStreamGroupSlug": "world-championship",
+                    "NotificationsStreamURL": "http://lol.qq.com/index.shtml?ADTAG=ied.client.pop.s5"
+                },
+                "lol.hn1.operational.legacy.Eternals": {
+                    "Enabled": true,
+                    "ServiceUrl": "https://hn1-k8s-bcs-internal.lol.qq.com:18080"
+                },
+                "lol.hn1.operational.legacy.FeaturedGame": {
+                    "MetadataEnabled": "ON"
+                },
+                "lol.hn1.operational.legacy.FeaturedModes": {
+                    "DisabledRgmButtonEnabled": false,
+                    "GoldenSpatulaClubDisabled": true,
+                    "MaxNotificationSaveDelayMinutes": 10,
+                    "NotificationsEnabled": false
+                },
+                "lol.hn1.operational.legacy.GameInvites": {
+                    "InviteBulkMaxSize": 200,
+                    "LobbyCreationEnabled": true,
+                    "ServiceEnabled": true
+                },
+                "lol.hn1.operational.legacy.GameTimerSync": {
+                    "PercentOfTotalTimerToSyncAt": 0.8
+                },
+                "lol.hn1.operational.legacy.Highlights": {
+                    "Enabled": true
+                },
+                "lol.hn1.operational.legacy.Inventory": {
+                    "BaseServiceUrl": "https://hn1-sz-cap.lol.qq.com:8501",
+                    "Enabled": true
+                },
+                "lol.hn1.operational.legacy.ItemSets": {
+                    "EditorEnabled": true,
+                    "RestrictedPageNamesEnabled": true,
+                    "SendItemSetsToGame": true
+                },
+                "lol.hn1.operational.legacy.LCUCollections": {
+                    "LCUCollectiblesChromasEnabled": false,
+                    "LCUCollectiblesFinishersEnabled": true,
+                    "LCUEmotesEnabled": true,
+                    "LCURunesVisible": false,
+                    "LCUSkinsViewerEnabled": true
+                },
+                "lol.hn1.operational.legacy.LcuChampionDetails": {
+                    "AbilitiesSectionEnabled": true,
+                    "Enabled": true,
+                    "PawEnabled": true,
+                    "SkinsSectionEnabled": true
+                },
+                "lol.hn1.operational.legacy.LcuChampionSelect": {
+                    "ChampTradingTooltipEnabled": false,
+                    "EnableFavorites": true,
+                    "EnablePositionFilters": true,
+                    "IsDisconnectNotificationEnabled": true,
+                    "PickOrderSwappingTooltipEnabled": false,
+                    "RandomChampionEnabledGameQueues": [
+                        -1,
+                        2,
+                        430,
+                        900,
+                        1020,
+                        1300,
+                        1400,
+                        1900,
+                        1700
+                    ],
+                    "RandomChampionRateLimitInterval": 1000,
+                    "RandomChampionRateLimitMaxActions": 1,
+                    "ReportingEnabled": true,
+                    "ShowEmoteButton": true,
+                    "SkinPurchaseEnabled": true,
+                    "SkinPurchaseTime": 11
+                },
+                "lol.hn1.operational.legacy.LcuEsportsSpectator": {
+                    "Enabled": true
+                },
+                "lol.hn1.operational.legacy.LcuGameSettings": {
+                    "GameplayEnabled": true,
+                    "HotkeysEnabled": true,
+                    "InterfaceEnabled": true,
+                    "SoundEnabled": true
+                },
+                "lol.hn1.operational.legacy.LcuHovercard": {
+                    "Disabled": false
+                },
+                "lol.hn1.operational.legacy.LcuLobby": {
+                    "AutoGrantInviteEnabled": true,
+                    "QueueEligibilityV2Enabled": true
+                },
+                "lol.hn1.operational.legacy.LcuProfiles": {
+                    "Enabled": true
+                },
+                "lol.hn1.operational.legacy.LcuPurchaseWidget": {
+                    "BaseUrl": "https://hn1-cloud-paw.lol.qq.com:8503/purchasewidget/",
+                    "CapOrdersUrl": "https://hn1-k8s-sgp.lol.qq.com:21019/services/cap/orders/orders-api/v2/",
+                    "Enabled": true
+                },
+                "lol.hn1.operational.legacy.LcuSocial": {
+                    "AutoLinkEnabled": true,
+                    "ChatWindowResizeEnabled": true,
+                    "DefaultGameQueues": "430,2,400,420,440,31,32,33,460,8,470,9,820,52,800,450,65,67,96,300,315,318,325,600,610,980,990,940,1090,6000,870,880,890",
+                    "EnabledGameQueues": "430,450,420,440,1090,1100,1130,1160,2200,870,880,890",
+                    "ForceChatFilter": true,
+                    "FriendsListGiftingEnabled": false,
+                    "MoreUnreadsEnabled": true,
+                    "NewChatButtonEnabled": true,
+                    "SortConversationsByTimeEnabled": true,
+                    "StatusesDisabled": true,
+                    "VirtualizedMessagesEnabled": false,
+                    "VirtualizedRosterEnabled": false
+                },
+                "lol.hn1.operational.legacy.LcuTutorial": {
+                    "CarouselChampIds": "21,122,103,11,99",
+                    "Enabled": true,
+                    "IntroABTestPercentage": 100,
+                    "NewPlayerExperienceEnabled": true,
+                    "SkipTutorialPathAfterLevel": 10,
+                    "StatsTimeout": 20000,
+                    "TutorialSummonerIcon": 23
+                },
+                "lol.hn1.operational.legacy.LeagueConfig": {
+                    "ApexDemotionNotificationEnabled": true,
+                    "EosNotificationsConfig": "{\"config\":[{\"name\":\"TFT\",\"seasonEndTime\":\"1573055999000\",\"offsetTime1\":\"1210000000\",\"offsetTime2\":\"604800000\",\"offsetTime3\":\"1123000000\"},{\"name\":\"SR\",\"seasonEndTime\":\"1574697599000\",\"offsetTime1\":\"1210000000\",\"offsetTime2\":\"604800000\",\"offsetTime3\":\"1123000000\"}]}",
+                    "EosNotificationsEnabled": true,
+                    "FlexRestrictionModalEnabled": true,
+                    "IsGlobalNotificationsEnabled": true,
+                    "RankedReferenceModalEnabled": false
+                },
+                "lol.hn1.operational.legacy.LeagueEdgeClient": {
+                    "Enabled": true
+                },
+                "lol.hn1.operational.legacy.LeagueEdgeClientEnabledServices": {
+                    "GameAgnosticMatchHistory": true,
+                    "Leagues": true,
+                    "MarketingPreferences": true,
+                    "Missions": true,
+                    "Parties": true,
+                    "Summoner": true
+                },
+                "lol.hn1.operational.legacy.LeaverBuster": {
+                    "IsLbsEnabled": true,
+                    "IsLockoutModalEnabled": true
+                },
+                "lol.hn1.operational.legacy.Loadouts": {
+                    "EnableStarShardsServices": true,
+                    "EnableStarShardsUpgradeFlow": true,
+                    "Enabled": true,
+                    "UseV4LoadoutFlow": true,
+                    "ValidInventoryTypes": [
+                        "EMOTE",
+                        "WARD_SKIN",
+                        "TOURNAMENT_FLAG",
+                        "TOURNAMENT_TROPHY",
+                        "TOURNAMENT_FRAME",
+                        "REGALIA_CREST",
+                        "REGALIA_BANNER",
+                        "MODE_PROGRESSION_REWARD",
+                        "COMPANION",
+                        "STRAWBERRY_MAP",
+                        "STRAWBERRY_LOADOUT_ITEM",
+                        "TFT_MAP_SKIN",
+                        "TFT_DAMAGE_SKIN",
+                        "TFT_PLAYBOOK",
+                        "NEXUS_FINISHER",
+                        "TFT_ZOOM_SKIN",
+                        "TFT_EVENT_PVE_BUDDY",
+                        "TFT_EVENT_PVE_DIFFICULTY",
+                        "JADE_RUNE_PAGE",
+                        "JADE_RUNE_MARK",
+                        "JADE_RUNE_SEAL",
+                        "JADE_RUNE_GLYPH",
+                        "JADE_RUNE_QUINTESSENCE",
+                        "PORTRAIT"
+                    ]
+                },
+                "lol.hn1.operational.legacy.LootConfig": {
+                    "Enabled": true,
+                    "EventChestsEnabled": true,
+                    "LcuEnabled": true,
+                    "PurchaseChestsEnabled": true
+                },
+                "lol.hn1.operational.legacy.Missions": {
+                    "EligibilityInventoryTypes": [
+                        "EVENT_PASS",
+                        "CHAMPION_SKIN",
+                        "SUMMONER_ICON",
+                        "EMOTE",
+                        "OPAL_ACHIEVEMENT",
+                        "ARAM_BOON"
+                    ],
+                    "MissionsEnabled": true,
+                    "MissionsFrontEndEnabled": true,
+                    "MissionsPollingTime": 1800.0,
+                    "MissionsTabTrackerEnabled": true,
+                    "MissionsUseV4Api": true,
+                    "SendSimpleInventoryTokens": true
+                },
+                "lol.hn1.operational.legacy.Mutators": {
+                    "CustomGameMutators": [
+                        "Banana",
+                        "TeambuilderRosterPositions(1)"
+                    ],
+                    "EnabledAssetMutators": [
+                        "GameModeName(CT18Halloween)",
+                        "GameModeName(CT18)",
+                        "ARURF",
+                        "PICKURF",
+                        "PRACTICETOOL",
+                        "TFTTURBO",
+                        "TFT_Event_FF",
+                        "TFT_Event_SF",
+                        "TFT_NPE_Bot",
+                        "TFT_PAIRS",
+                        "TFT_Set3",
+                        "TFT_Set8_LUNAR",
+                        "TFT_Event_CT",
+                        "TFT_Event_5YR",
+                        "TFT_Set5_Stage2_Revival",
+                        "TFT_Set4_Stage2_Revival",
+                        "TFT_Set10_Revival",
+                        "TFT_Event_PM",
+                        "SWIFTPLAY",
+                        "URF"
+                    ],
+                    "EnabledModes": [
+                        "CLASSIC",
+                        "TUTORIAL",
+                        "ARAM",
+                        "OneForAll",
+                        "PRACTICETOOL"
+                    ],
+                    "EnabledMutators": [
+                        "PracticeTool",
+                        "OneForAll"
+                    ]
+                },
+                "lol.hn1.operational.legacy.NewMatchHistory": {
+                    "Enabled": true,
+                    "TftMatchHistoryEnabled": true
+                },
+                "lol.hn1.operational.legacy.Parties": {
+                    "Enabled": true,
+                    "EnabledForTeamBuilderQueues": true,
+                    "OpenPartyEnable": true,
+                    "PremadeEligibilityFromPartiesEnabled": true,
+                    "RegistrationCredentialsRequired": true
+                },
+                "lol.hn1.operational.legacy.PartyRewards": {
+                    "Enabled": false,
+                    "GameFlowVisualUpdate": false
+                },
+                "lol.hn1.operational.legacy.Perks": {
+                    "PerksEnabled": true,
+                    "RestrictedPageNamesEnabled": true
+                },
+                "lol.hn1.operational.legacy.PersonalizedOffers": {
+                    "BaseServiceURL": "hn1-k8s-sgp.lol.qq.com",
+                    "HubEnabled": false,
+                    "Port": 22019,
+                    "Protocol": "https://",
+                    "ServicePath": "personalized-offers/",
+                    "ShowNavButton": false,
+                    "ThemedBackground": false
+                },
+                "lol.hn1.operational.legacy.PlayerBehavior": {
+                    "ReformCardV2Enabled": true
+                },
+                "lol.hn1.operational.legacy.PlayerNotification": {
+                    "Enabled": true
+                },
+                "lol.hn1.operational.legacy.PlayerPreferences": {
+                    "Enabled": true,
+                    "EnforceHttps": true,
+                    "ServiceEndpoint": "https://hn1-k8s-sgp.lol.qq.com:21019",
+                    "Version": "v3"
+                },
+                "lol.hn1.operational.legacy.Profiles": {
+                    "SkinsPickerEnabled": true
+                },
+                "lol.hn1.operational.legacy.PublishingContent": {
+                    "Enabled": true,
+                    "TftHubCardsUrl": "https://lol.qq.com/act/tfthubdata/tft_data.json"
+                },
+                "lol.hn1.operational.legacy.QueueImages": {
+                    "OverrideQueueImage": true
+                },
+                "lol.hn1.operational.legacy.QueueRestriction": {
+                    "AllowablePremadeSizesForQueueId440": "1,2,3,4,5",
+                    "MaxTierAndRankForPremadeSize1": "CHALLENGER-I",
+                    "MaxTierAndRankForPremadeSize1QueueId420": "CHALLENGER-I",
+                    "MaxTierAndRankForPremadeSize1QueueId440": "CHALLENGER-I",
+                    "MaxTierAndRankForPremadeSize1QueueId470": "CHALLENGER-I",
+                    "MaxTierAndRankForPremadeSize1QueueId9": "CHALLENGER-I",
+                    "MaxTierAndRankForPremadeSize2": "MASTER-I",
+                    "MaxTierAndRankForPremadeSize2QueueId420": "CHALLENGER-I",
+                    "MaxTierAndRankForPremadeSize2QueueId440": "MASTER-I",
+                    "MaxTierAndRankForPremadeSize2QueueId470": "CHALLENGER-I",
+                    "MaxTierAndRankForPremadeSize2QueueId9": "CHALLENGER-I",
+                    "MaxTierAndRankForPremadeSize3": "PLATINUM-I",
+                    "MaxTierAndRankForPremadeSize3QueueId420": "CHALLENGER-I",
+                    "MaxTierAndRankForPremadeSize3QueueId440": "PLATINUM-I",
+                    "MaxTierAndRankForPremadeSize3QueueId470": "CHALLENGER-I",
+                    "MaxTierAndRankForPremadeSize3QueueId9": "CHALLENGER-I",
+                    "MaxTierAndRankForPremadeSize4": "PLATINUM-I",
+                    "MaxTierAndRankForPremadeSize4QueueId420": "CHALLENGER-I",
+                    "MaxTierAndRankForPremadeSize4QueueId440": "PLATINUM-I",
+                    "MaxTierAndRankForPremadeSize4QueueId470": "CHALLENGER-I",
+                    "MaxTierAndRankForPremadeSize4QueueId9": "CHALLENGER-I",
+                    "MaxTierAndRankForPremadeSize5": "PLATINUM-I",
+                    "MaxTierAndRankForPremadeSize5QueueId420": "CHALLENGER-I",
+                    "MaxTierAndRankForPremadeSize5QueueId440": "PLATINUM-I",
+                    "MaxTierAndRankForPremadeSize5QueueId470": "CHALLENGER-I",
+                    "MaxTierAndRankForPremadeSize5QueueId9": "CHALLENGER-I",
+                    "QueuesRequiringTwentyChampions": "[420,440]",
+                    "RankedDuoQueueDefaultUnseededTier": "SILVER",
+                    "RankedDuoQueueDefaultUnseededTierQueueId410": "SILVER",
+                    "RankedDuoQueueDefaultUnseededTierQueueId420": "SILVER",
+                    "RankedDuoQueueDefaultUnseededTierQueueId440": "SILVER",
+                    "RankedDuoQueueDefaultUnseededTierQueueId470": "SILVER",
+                    "RankedDuoQueueDefaultUnseededTierQueueId9": "SILVER",
+                    "RankedDuoQueueRestrictionMaxDelta": 1,
+                    "RankedDuoQueueRestrictionMode": "TIER",
+                    "RankedHighMmrPremadeMaxSize": 5,
+                    "RankedHighMmrPremadeRank": "V",
+                    "RankedHighMmrPremadeRestrictionEnabled": false,
+                    "RankedHighMmrPremadeTier": "DIAMOND",
+                    "RankedHighSkillLowestTier": "DIAMOND",
+                    "RankedHighSkillLowestTierQueueId410": "DIAMOND",
+                    "RankedHighSkillLowestTierQueueId420": "DIAMOND",
+                    "RankedHighSkillLowestTierQueueId440": "DIAMOND",
+                    "RankedHighSkillLowestTierQueueId470": "DIAMOND",
+                    "RankedHighSkillLowestTierQueueId9": "DIAMOND",
+                    "RankedHighSkillRestrictionMaxDelta": 5,
+                    "RankedHighSkillRestrictionMaxDeltaQueueId410": 3,
+                    "RankedHighSkillRestrictionMaxDeltaQueueId420": 3,
+                    "RankedHighSkillRestrictionMaxDeltaQueueId440": 3,
+                    "RankedHighSkillRestrictionMaxDeltaQueueId470": 3,
+                    "RankedHighSkillRestrictionMaxDeltaQueueId9": 1,
+                    "RankedHighSkillRestrictionMode": "TIER",
+                    "RankedHighSkillRestrictionModeQueueId410": "RANK",
+                    "RankedHighSkillRestrictionModeQueueId420": "RANK",
+                    "RankedHighSkillRestrictionModeQueueId440": "RANK",
+                    "RankedHighSkillRestrictionModeQueueId470": "RANK",
+                    "RankedHighSkillRestrictionModeQueueId9": "TIER",
+                    "RankedLowSkillRestrictionMaxDelta": 5,
+                    "RankedLowSkillRestrictionMaxDeltaQueueId410": 1,
+                    "RankedLowSkillRestrictionMaxDeltaQueueId420": 1,
+                    "RankedLowSkillRestrictionMaxDeltaQueueId440": 1,
+                    "RankedLowSkillRestrictionMaxDeltaQueueId470": 1,
+                    "RankedLowSkillRestrictionMaxDeltaQueueId9": 1,
+                    "RankedLowSkillRestrictionMode": "TIER",
+                    "RankedLowSkillRestrictionModeQueueId410": "TIER",
+                    "RankedLowSkillRestrictionModeQueueId420": "TIER",
+                    "RankedLowSkillRestrictionModeQueueId440": "TIER",
+                    "RankedLowSkillRestrictionModeQueueId470": "TIER",
+                    "RankedLowSkillRestrictionModeQueueId9": "TIER",
+                    "ServiceEnabled": true
+                },
+                "lol.hn1.operational.legacy.Rewards": {
+                    "Enabled": true
+                },
+                "lol.hn1.operational.legacy.SuggestedPlayers": {
+                    "Enabled": false
+                },
+                "lol.hn1.operational.legacy.TencentAntiAddiction": {
+                    "AntiAddictionUrl": "https://hn1-k8s-sgp.lol.qq.com:21019/cn-anti-addiction-external/v1/application-events",
+                    "Enabled": false
+                },
+                "lol.hn1.operational.legacy.Trophies": {
+                    "IsEnabledOnProfile": true,
+                    "IsOtherSummonersProfileEnabled": true
+                },
+                "lol.hn1.operational.legacy.Voice": {
+                    "Enabled": true
+                },
+                "lol.hn1.operational.legacy.WardSkinConfig": {
+                    "UseLoadouts": true,
+                    "WardSkinSelection": true
+                },
+                "lol.hn1.operational.queues.order": "1230,6100,430,480,400,420,440,450,452,490,700,701,710,720,721,830,840,842,850,860,870,880,890,900,901,1020,1090,1100,1101,1102,1110,1111,1130,1132,1150,1160,1170,1171,1180,1181,1190,1220,1300,1400,1810,1820,1830,1840,1700,1900,2000,2010,2020,2200,2450,3000,3010,6000,1710,1731,1732,1091,1092,1131,6110,3280,4210,4220,4240,4250,4260,4310,3260,3262,4320,1210,460,470,820,800,300,315,318,325,600,610,980,990,940,6080",
+                "lol.hn1.operational.queues.queueConfigs": [
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isVisibleInClient": false,
+                        "mutators": "BananasFoster(1),BannerSystem(1),TeambuilderRosterPositions(1),TrophySystem(1),EnableElephant,Event_Hall_Of_Legends",
+                        "queueId": 400
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "BananasFoster(1),BannerSystem(1),TeambuilderRosterPositions(1),TrophySystem(1),WriteSNRWithMLEGSValidation,MLBotDataExtraction,WriteMLEGS,Event_Hall_Of_Legends",
+                        "queueId": 420
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "BananasFoster(1),TeambuilderRosterPositions(1)",
+                        "queueId": 422
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "TencentAISDKAllowed,WriteSNR,BananasFoster(1),BannerSystem(1),TeambuilderRosterPositions(1),TrophySystem(1),WriteSNRWithMLEGSValidation,MLBotDataExtraction,WriteMLEGS,Event_Hall_Of_Legends",
+                        "queueId": 430
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "BananasFoster(1),TeambuilderRosterPositions(1),Tomato2023",
+                        "queueId": 432
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "BananasFoster(1),BannerSystem(1),TeambuilderRosterPositions(1),TrophySystem(1),WriteSNRWithMLEGSValidation,MLBotDataExtraction,WriteMLEGS,Event_Hall_Of_Legends",
+                        "queueId": 440
+                    },
+                    {
+                        "f2pRotations": "sr,aram",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "BattleBoost,ModeProgression(1),CompanionFeatureMutator(1),ARAMCompanionMutator,BananasFoster(1),EnableElephant",
+                        "queueId": 450
+                    },
+                    {
+                        "f2pRotations": "sr,aram",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "BattleBoost,ModeProgression(1),CompanionFeatureMutator(1),ARAMCompanionMutator,BananasFoster(1)",
+                        "queueId": 452
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "BananasFoster(1),BannerSystem(1),TeambuilderRosterPositions(1),TrophySystem(1),CasualSurrender,EnableElephant,Event_Hall_Of_Legends",
+                        "queueId": 480
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "BananasFoster(1),BannerSystem(1),TeambuilderRosterPositions(1),TrophySystem(1),CasualSurrender",
+                        "queueId": 490
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "BananasFoster(1),BannerSystem(1),TeambuilderRosterPositions(1),TrophySystem(1),Tournament",
+                        "queueId": 700
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "BananasFoster(1),TeambuilderRosterPositions(1),Tournament,BannerSystem(1),TrophySystem(1)",
+                        "queueId": 701
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueId": 710,
+                        "reasonCode": 0,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "Tournament",
+                        "queueId": 720
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "Tournament",
+                        "queueId": 721
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "BannerSystem(1),ARURF,BattleBoost,TrophySystem(1),Tournament",
+                        "queueId": 740
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "BannerSystem(1),ARURF,BattleBoost,TrophySystem(1),Tournament",
+                        "queueId": 741
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "OnboardCoopBeginner,LearningQuests,BananasFoster(1),BannerSystem(1),TeambuilderRosterPositions(1),TrophySystem(1)",
+                        "queueId": 830
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "AdvancedLearningQuests,BananasFoster(1),BannerSystem(1),TeambuilderRosterPositions(1),TrophySystem(1)",
+                        "queueId": 840
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "RSBOT,BananasFoster(1),TipsTS_Launch,Worlds_Winner_3,TeambuilderRosterPositions(1)",
+                        "queueId": 842
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueId": 843
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "AdvancedLearningQuests,BananasFoster(1),BannerSystem(1),TeambuilderRosterPositions(1),TrophySystem(1)",
+                        "queueId": 850
+                    },
+                    {
+                        "f2pRotations": "sr,aram",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueId": 860
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr,aram",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueId": 861
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "RSBOT,EnableElephant",
+                        "queueId": 870
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "RSBOT,EnableElephant",
+                        "queueId": 880
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "RSBOT,RSBotBoosting,EnableElephant",
+                        "queueId": 890
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 892,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "ARURF,BattleBoost,EnableElephant",
+                        "queueId": 900
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "ARURF,BattleBoost",
+                        "queueId": 901
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueId": 1020
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "GameModeName(Standard)",
+                        "queueId": 1090
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueId": 1091
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueId": 1092
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "banana,GameModeName(Standard)",
+                        "queueId": 1100
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueId": 1101
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueId": 1102
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "TFT_TutorialGame",
+                        "queueId": 1110
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "TFT_Simulation",
+                        "queueId": 1111
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "TFTTURBO",
+                        "queueId": 1130
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "TFT_PAIRS",
+                        "queueId": 1150
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "TFT_PAIRS,GameModeName(DoubleUp)",
+                        "queueId": 1160
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "TFT_Set8_LUNAR",
+                        "queueId": 1171
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "TFT_Event_SF",
+                        "queueId": 1180
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "TFT_Event_SF",
+                        "queueId": 1181
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "TFT_Event_FF",
+                        "queueId": 1190
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "TFT_Event_CT",
+                        "queueId": 1210
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "TFT_PVE_PUZZLE_MIGRATION,GameModeName(Tockers)",
+                        "queueId": 1220
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "GameModeName(CT18Halloween)",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 1230,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 1231,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 1232,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 1235,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueId": 1300
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueId": 1400
+                    },
+                    {
+                        "f2pRotations": "arena",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "EnableElephant",
+                        "queueId": 1700
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "arena",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueId": 1702
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "arena",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "Banana",
+                        "queueId": 1704
+                    },
+                    {
+                        "f2pRotations": "arena",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "EnableElephant",
+                        "queueId": 1710
+                    },
+                    {
+                        "f2pRotations": "arena",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "RSBOT_15",
+                        "queueId": 1731
+                    },
+                    {
+                        "f2pRotations": "arena",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "RSBOT_14",
+                        "queueId": 1732
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "aram",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "CHERRY_SIZE_3,EnableElephant",
+                        "queueId": 1740,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "aram",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "CHERRY_SIZE_3,EnableElephant",
+                        "queueId": 1750
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "aram",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "CHERRY_SIZE_3,EnableElephant",
+                        "queueId": 1753
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueId": 1810
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueId": 1820
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueId": 1830
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueId": 1840
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "PICKURF,EnableElephant",
+                        "queueId": 1900
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "EnableElephant",
+                        "queueId": 2000
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "EnableElephant",
+                        "queueId": 2010
+                    },
+                    {
+                        "f2pRotations": "sr",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "EnableElephant",
+                        "queueId": 2020
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 2210,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "EnableElephant",
+                        "queueId": 2300
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "nova",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 2310,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr,aram",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "TencentAISDKAllowed,ModeProgression(1),CompanionFeatureMutator(1),ARAMCompanionMutator,BananasFoster(1),EnableElephant,WriteSNR",
+                        "queueId": 2400
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueId": 2401,
+                        "reasonCode": 0,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr,aram",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 2410,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr,aram",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 2450,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "GameModeName(Standard)",
+                        "queueId": 3000
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "TFTTURBO",
+                        "queueId": 3010
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "TFT_PAIRS,TFT_DoubleUpSubteamIndex",
+                        "queueId": 3020
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "EnableElephant,Event_Hall_Of_Legends",
+                        "queueId": 3100
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "EnableElephant,Event_Hall_Of_Legends",
+                        "queueId": 3110
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "EnableElephant,Event_Hall_Of_Legends",
+                        "queueId": 3120
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "EnableElephant,Event_Hall_Of_Legends",
+                        "queueId": 3130
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "EnableElephant,Event_Hall_Of_Legends",
+                        "queueId": 3140
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "ARURF,BattleBoost,EnableElephant",
+                        "queueId": 3150
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueId": 3161
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "EnableElephant",
+                        "queueId": 3200
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "EnableElephant",
+                        "queueId": 3210
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "EnableElephant",
+                        "queueId": 3220
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "EnableElephant",
+                        "queueId": 3230
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "EnableElephant",
+                        "queueId": 3240
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "jade",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "ClassicTencent",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 3260,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "jade",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "ClassicTencent",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 3262,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr,aram",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "EnableElephant,CompanionFeatureMutator(1),ARAMCompanionMutator,BananasFoster(1)",
+                        "queueId": 3270
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr,aram",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 3280,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4011,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "nova",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4013,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4042,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4043,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4045,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4046,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4100,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4102,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4104,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4105,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4106,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4107,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4110,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4111,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4120,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4121,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4122,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4123,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4124,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4131,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4132,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4160,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4170,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4180,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "Doombots,RUBY_DIFFICULTY(EASY)",
+                        "queueId": 4210
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "Doombots,RUBY_DIFFICULTY(HARD)",
+                        "queueId": 4220
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "Doombots,RUBY_TRIALS_OF_DOOM(1)",
+                        "queueId": 4240
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "Doombots,RUBY_TRIALS_OF_DOOM(2)",
+                        "queueId": 4250
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "Doombots,RUBY_TRIALS_OF_DOOM(3)",
+                        "queueId": 4260
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "jade",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "ClassicTencent,WriteSNRWithMLEGSValidation,MLBotDataExtraction,WriteMLEGS",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4310,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "jade",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "ClassicTencent",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4320,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr,aram",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4450,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr,aram",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4451,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "sr,aram",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 4452,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": true,
+                        "isVisibleInClient": false,
+                        "mutators": "GameModeName(CT18)",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 6080,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 6081,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 6082,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 6085,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "TFT_Set4",
+                        "queueId": 6100
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": true,
+                        "isSpectatable": true,
+                        "isVisibleInClient": true,
+                        "mutators": "",
+                        "queueId": 6110
+                    },
+                    {
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "TFT_Event_5YR,DisableAllChat",
+                        "queueId": 6120
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "TFT_Event_PM",
+                        "queueId": 6130
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 7050,
+                        "requiredEntitlements": []
+                    },
+                    {
+                        "disabledChampionIds": [],
+                        "f2pRotations": "",
+                        "isEnabled": false,
+                        "isSpectatable": false,
+                        "isVisibleInClient": false,
+                        "mutators": "",
+                        "queueDisabledReason": "NOT_SET",
+                        "queueId": 7051,
+                        "requiredEntitlements": []
+                    }
+                ],
+                "lol.hn1.operational.spectator": {
+                    "enabled": true,
+                    "enforceGridSpectating": false
+                },
+                "payments.pay_plugin.enabled": false,
+                "riot.eula.agreementBaseURI": "https://lol.qq.com/agreement/billreform",
+                "riot.eula.agreementMap": {
+                    "agreements": {
+                        "rgl_default": {
+                            "available_locales": [
+                                "zh_TW"
+                            ],
+                            "default_locale": "zh_TW"
+                        }
+                    }
+                },
+                "riot.eula.agreements": {
+                    "privacy-policy": {
+                        "rgl_default": {
+                            "version": "2021-05-28T12:00:30Z",
+                            "zh_tw": [
+                                {
+                                    "filename": "page.html"
+                                }
+                            ]
+                        }
+                    }
+                },
+                "riot.eula.countryMap": {
+                    "default": {
+                        "agreement": "rgl_default"
+                    },
+                    "overrides": {}
+                },
+                "rms.heartbeat_interval_seconds": 50,
+                "rms.host": "wss://hn1-k8s-rms.lol.qq.com",
+                "rms.port": 443,
+                "sanitizer.whitelists.enabled": true,
+                "tft.client_settings.home_event_button.web_override": {
+                    "Home.EventButton.Set19Welcome": "https://lol.qq.com/act/activitycenters/v2/index.html#/?gameType=tft&page=a202612033647tfts19&devmode=lcu"
+                },
+                "tft.client_settings.lobby.nav_in_queue.disabled": true,
+                "tft.client_settings.otel_collector_url": "https://bkte-collector.bk.tencent.com:443",
+                "tft.client_settings.store_moments": {
+                    "enabled": true,
+                    "passId": "7ee96262-8db1-4386-af97-157fc413078c",
+                    "progressionGroupId": "6f0b3e40-b57e-4a5c-9305-1bccd74171cb"
+                },
+                "tft.client_settings.store_sections": {
+                    "sections": [
+                        {
+                            "comment": "Moments tab",
+                            "sectionTag": "StoreSection.Moments"
+                        },
+                        {
+                            "comment": "Bounties tab",
+                            "sectionTag": "StoreSection.Bounties"
+                        },
+                        {
+                            "comment": "Mythic tab",
+                            "sectionTag": "StoreSection.Mythic"
+                        },
+                        {
+                            "comment": "Seasonal tab",
+                            "sectionTag": "StoreSection.Seasonal"
+                        },
+                        {
+                            "comment": "Catalog tab",
+                            "sectionTag": "StoreSection.Catalog"
+                        },
+                        {
+                            "comment": "Purchases tab",
+                            "sectionTag": "StoreSection.Purchases"
+                        }
+                    ]
+                },
+                "tft.client_settings.streamer_mode_enabled": {
+                    "enabled": false
+                },
+                "tft.client_settings.web.allowed_popup_prefixes": "https://lol.qq.com,https://v.qq.com,https://pay.qq.com",
+                "voice_chat.vts_endpoints": {
+                    "gvoice_ch": "https://hn1-k8s-sgp.lol.qq.com:21019"
+                }
+            },
+            "params": {
+                "appName": "Riot Client",
+                "namespace": "",
+                "patchline": "KeystoneFoundationTencentLeagueLivePublicWin",
+                "region": "TENCENT",
+                "type": 0,
+                "version": "143.0.17.5352"
+            },
+            "updateTime": 1796869525
         },
         {
             "data": {
@@ -5694,7 +8764,7 @@
                 "type": 0,
                 "version": "143.0.5.5260"
             },
-            "updateTime": 1796729535
+            "updateTime": 1796824198
         },
         {
             "data": {

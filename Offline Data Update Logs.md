@@ -1304,5 +1304,19 @@
 				</ul>
 			</td>
 		</tr>
+		<tr>
+			<td style="text-align:center;">2026-12-10 11-41-36</td>
+			<td style="text-align:center;">1</td>
+			<td>
+				<ul style="list-style-type: disc; margin-left: 2px;">
+					<li>
+						Latest: <ul style="list-style-type: disc; margin-left: 2px;">
+							<li>LoL: 16.23.844.8884 -> 16.24.845.8005</li>
+							<li>TFT: 19.1.0.6086653 -> 19.1.0.6105414</li>
+						</ul>
+					</li>
+				</ul>	
+			</td>
+		</tr>
 	</tbody>
 </table>
